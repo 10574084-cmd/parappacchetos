@@ -1,0 +1,8 @@
+﻿Cheat,Código GameShark,Dirección en MainRAM (hex),Tamaño,Valor,Estado,Notas
+Siempre Cool (medidor de rap),801C368E 0000,1C368E,2 bytes,0000 = Cool,Probado en este archivo,Se fuerza a Cool aunque no aciertes. Hay que mantenerlo escrito cada cuadro.
+Medidor en Good,801C368E 0001,1C368E,2 bytes,0001 = Good,Visto en el juego (el valor pasó a 1 solo),Valor leído durante la partida; no lo forcé.
+Medidor en Bad,801C368E 0002,1C368E,2 bytes,0002 = Bad,Solo según la fuente,No probado.
+Medidor en Awful,801C368E 0003,1C368E,2 bytes,0003 = Awful,Solo según la fuente,No probado.
+Puntaje siempre 999,801C3670 03E7,1C3670,2 bytes,03E7 = 999,Probado en este archivo,La pantalla muestra SCORE 999. El juego lo vuelve a poner en 0 si no se mantiene.
+Desbloquear KT & The Sunny Funny Band,30087B92 0001,087B92,1 byte,01,Solo según la fuente,No probado.
+Desbloquear todas las etapas,30087B92 0001 / 50000602 0000 / 30087B86 0003,087B92 y 087B86,1 byte cada uno,01 y 03,Solo según la fuente,No probado. Es un código de varias líneas.
